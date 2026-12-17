@@ -26,6 +26,9 @@ To reach out to me, please go to linkedIn [Here](linkedin.com/in/kavuyi-muhandu)
 - Always up for learning new things!
 - Hobbies: Reading! Building projects! and more Reading!📖
 
+
+<img width="304" height="304" alt="data-analytics-essentials" src="https://github.com/user-attachments/assets/e8768c60-67af-4820-85ca-ade0e0eeddc3" />
+
 <!--
 **Vuyi736/Vuyi736** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
